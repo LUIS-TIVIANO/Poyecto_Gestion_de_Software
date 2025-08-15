@@ -1,0 +1,7 @@
+[Versión 1 → Versión 2]
+- Se corrigió error tipográfico en el apartado 4.2.
+- Se aclaró el flujo de generación de reportes mensuales.
+
+[Versión 2 → Versión 3]
+- Se añadió el requisito 5.4: exportar reportes en formato PDF.
+- Se ajustó la descripción del requisito 3.1 para incluir validación de datos.
